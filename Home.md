@@ -1,6 +1,7 @@
 ## Terminology
 
 * Component - A self contained rendering component
+* Container - A special type of component used to switch between views
 * Action - Any kind of interaction managed locally by the app logic
 * Request - Any kind of interaction that needs a communication to the remote endpoint
 
