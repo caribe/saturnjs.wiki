@@ -1,9 +1,36 @@
-## Terminology
+SaturnJS is a Javascript library, not really a framework, to make common tasks in single-page web applications more simple. It is really simple to learn and does not force you to strange behaviors, but uses a few conventions.
 
-* Component - A self contained rendering component
-* Container - A special type of component used to switch between views
-* Action - Any kind of interaction managed locally by the app logic
-* Request - Any kind of interaction that needs a communication to the remote endpoint
+## Single-page web applications?
+
+[Single page applications](https://en.wikipedia.org/wiki/Single-page_application) (SPA) are web application that use a single HTML file width a bunch of views displayed to the user. The advantage is a better user experience without annoying page reloads.
+
+This kind of patters is also used by [Apache Cordova](https://en.wikipedia.org/wiki/Apache_Cordova), a framework to build hybrid mobile applications.
+
+## SaturnJS implements the Model-View-Controller pattern
+
+Because in fact it is what you need. And as you can imaging the View is HTML, the Controller is Javascript and the Model is a remote API you will communicate with.
+
+### The View
+
+Any HTML block element can be used as a view in SaturnJS, but in most cases a `<div>` will be the best choice. So a View will be a simple subtree in your document and will look like this snipped:
+
+    <div id="myComponent">
+         <a href="#!menu">Open menu<a>
+    </div>
+
+Please note that SaturnJS views cannot contain any logic, not even conditionals, so thay cannot be defined as HTML templates. The only real construct are loops, but we will talk about them later.
+
+### The Controller
+
+Controllers are Javascript classes that contains all the logic. They will implement some method to do what you need, but still remaining very simple.
+
+`sj.component("myComponent", { ... })`
+
+### The Model
+
+As said before SaturnJS does not really contain a model. Data is intended to be fetched from a remote API in JSON format. So you have to create an API for your application that interacts with your database.
+
+## Start working with SaturnJS
 
 ## Define a component
 
