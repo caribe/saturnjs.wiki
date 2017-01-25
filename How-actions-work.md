@@ -1,5 +1,7 @@
 The user interacts with the application by clicking on anchors and by submitting forms. This actions are driven by SaturnJS checking some specific markers.
 
+When an action is called SaturnJS will do some work and then calls the component's onaction handler passing the data.
+
 ## External actions
 
 When you need to send a request to your API you have to use the `#?` marker:
@@ -34,7 +36,7 @@ Again the action will be passed to the component's onaction handler, this time w
 
 Need to call an action from your logic? That's easy too: `sj.call("#!do=myComponent&action=callme")`
 
-## Stripe action calls
+## Keep action calls clean
 
 SaturnJS will take care of your calls and set default values for parameters. So if you omit the "do" parameter it will set to the current component. If you omit the "action" it will be set to "action".
 
