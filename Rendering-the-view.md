@@ -4,18 +4,18 @@ The Component's render method is the magic of SaturnJS. It takes some data and w
 
 Here a simple example:
 
-  this.render({
-    field1: "text",
-    field2: {
-       _: "text",
-       attr: "value",
-    },
-    field3: false,
-    field4: [
-      { "field4loop": "text1" },
-      { "field4loop": "text2" }
-    ]
-  })
+    this.render({
+      field1: "text",
+      field2: {
+         _: "text",
+         attr: "value",
+      },
+      field3: false,
+      field4: [
+        { "field4loop": "text1" },
+        { "field4loop": "text2" }
+      ]
+    })
 
 SaturnJS will first search HTML elements with name set to "field1". Since we passed a string it will set the first text node of the element to that value or, if the element is an INPUT, the value attribute.
 
