@@ -14,7 +14,8 @@ Here a simple example:
       _: { className: "class1" },
       field4: [
         { "field4loop": "text1" },
-        { "field4loop": "text2" }
+        { "field4loop": { _: "text2", className: "class2" },
+        { _: { className: "class3" }, "field4loop": "text3" },
       ],
     })
 
